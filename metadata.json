@@ -1,0 +1,5 @@
+{
+  "name": "Cursos Livres - Plataforma de Ensino",
+  "description": "Uma plataforma moderna e escalável para oferecer cursos online, começando com o curso de Primeiros Socorros. O site permite que os usuários se cadastrem, acessem uma área de aluno e consumam o conteúdo do curso de forma digital ou física.",
+  "requestFramePermissions": []
+}
